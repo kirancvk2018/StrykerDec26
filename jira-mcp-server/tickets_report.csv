@@ -1,0 +1,24 @@
+Parent Ticket,Ticket Key,Summary,Status,Type
+KAN-506,KAN-506,Ticket 5: Task for Kiran Synechron Module 10,Resolved,Parent
+KAN-506,KAN-521,Sub-task 3: Task for KAN-506,To Do,Sub-task
+KAN-506,KAN-520,Sub-task 2: Task for KAN-506,To Do,Sub-task
+KAN-506,KAN-519,Sub-task 1: Task for KAN-506,To Do,Sub-task
+KAN-505,KAN-505,Ticket 4: Task for Kiran Synechron Module 10,In Progress,Parent
+KAN-505,KAN-518,Sub-task 3: Task for KAN-505,To Do,Sub-task
+KAN-505,KAN-517,Sub-task 2: Task for KAN-505,To Do,Sub-task
+KAN-505,KAN-516,Sub-task 1: Task for KAN-505,To Do,Sub-task
+KAN-504,KAN-504,Ticket 3: Task for Kiran Synechron Module 10,In Progress,Parent
+KAN-504,KAN-515,Sub-task 3: Task for KAN-504,To Do,Sub-task
+KAN-504,KAN-514,Sub-task 2: Task for KAN-504,To Do,Sub-task
+KAN-504,KAN-513,Sub-task 1: Task for KAN-504,To Do,Sub-task
+KAN-503,KAN-503,Ticket 2: Task for Kiran Synechron Module 10,To Do,Parent
+KAN-503,KAN-512,Sub-task 3: Task for KAN-503,To Do,Sub-task
+KAN-503,KAN-511,Sub-task 2: Task for KAN-503,To Do,Sub-task
+KAN-503,KAN-510,Sub-task 1: Task for KAN-503,To Do,Sub-task
+KAN-502,KAN-502,Ticket 1: Task for Kiran Synechron Module 10,To Do,Parent
+KAN-502,KAN-509,Sub-task 3: Task for KAN-502,To Do,Sub-task
+KAN-502,KAN-508,Sub-task 2: Task for KAN-502,To Do,Sub-task
+KAN-502,KAN-507,Sub-task 1: Task for KAN-502,To Do,Sub-task
+KAN-499,KAN-499,Kiran-Synechron-10-Jul2026,To Do,Parent
+KAN-499,KAN-501,Sub-task 2: Testing & Validation,To Do,Sub-task
+KAN-499,KAN-500,Sub-task 1: Module Implementation,To Do,Sub-task

@@ -1,0 +1,5 @@
+{"endpoint": "/v1/devices/{device_id}/status", "method": "GET", "status_code": 200, "body": {"device_id": "D-101", "status": "online", "last_seen": "2026-02-01T10:00:00Z"}}
+{"endpoint": "/v1/devices/{device_id}/status", "method": "GET", "status_code": 200, "body": {"device_id": "D-102", "status": "offline"}}
+{"endpoint": "/v1/diagnostics/summary", "method": "GET", "status_code": 200, "body": {"total_events": "42", "severity_counts": {"WARN": 10}}}
+{"endpoint": "/v1/maintenance/requests", "method": "POST", "status_code": 200, "body": {"request_id": "M-201", "state": "created"}}
+{"endpoint": "/v1/maintenance/requests", "method": "POST", "status_code": 201, "body": {"request_id": "M-202"}}

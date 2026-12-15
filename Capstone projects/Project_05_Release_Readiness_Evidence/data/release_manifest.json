@@ -1,0 +1,11 @@
+{
+  "release_candidate": "RC-2026.03",
+  "candidate_build_id": "BLD-771",
+  "required_evidence": [
+    "unit-tests",
+    "integration-tests",
+    "static-analysis",
+    "open-defect-review"
+  ],
+  "note": "Synthetic release manifest."
+}

@@ -1,0 +1,9 @@
+{
+  "change_id": "CR-2026-017",
+  "description": "Change event validation to reject empty component values",
+  "changed_requirement_ids": [
+    "REQ-101",
+    "REQ-105"
+  ],
+  "notes": "Synthetic change request for training only."
+}

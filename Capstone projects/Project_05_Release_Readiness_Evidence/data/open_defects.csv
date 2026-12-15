@@ -1,0 +1,4 @@
+defect_id,priority,status,build_id,summary
+BUG-401,High,Open,BLD-771,Intermittent timeout in synthetic test
+BUG-402,Low,Closed,BLD-771,Documentation label mismatch
+BUG-403,Critical,Open,BLD-770,Synthetic blocker retained for exercise

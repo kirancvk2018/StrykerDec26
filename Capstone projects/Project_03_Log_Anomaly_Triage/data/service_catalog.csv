@@ -1,0 +1,5 @@
+service,owner_team,criticality
+gateway,Platform,High
+device-registry,Device Platform,High
+notification,Messaging,Medium
+identity,IAM,High

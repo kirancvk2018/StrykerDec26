@@ -1,0 +1,5 @@
+component_id,component_name
+CMP-01,Input validation
+CMP-02,Event analysis
+CMP-03,Report generation
+CMP-04,Unused legacy adapter

@@ -1,0 +1,4 @@
+build_id,pipeline,result,completed_at
+BLD-771,unit-tests,PASS,2026-03-12T08:00:00Z
+BLD-771,static-analysis,PASS,2026-03-12T08:05:00Z
+BLD-770,integration-tests,FAIL,2026-03-12T08:10:00Z

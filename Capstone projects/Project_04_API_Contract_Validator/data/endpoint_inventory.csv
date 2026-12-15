@@ -1,0 +1,4 @@
+endpoint,method,owner
+/v1/devices/{device_id}/status,GET,Device Platform
+/v1/diagnostics/summary,GET,Quality Tools
+/v1/maintenance/requests,POST,Service Operations

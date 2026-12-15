@@ -1,0 +1,2 @@
+{"endpoint": "/v1/maintenance/requests", "method": "POST", "body": {"device_id": "D-101", "reason": "routine check"}}
+{"endpoint": "/v1/maintenance/requests", "method": "POST", "body": {"device_id": "D-102"}}

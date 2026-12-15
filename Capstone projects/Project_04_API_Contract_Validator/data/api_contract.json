@@ -1,0 +1,36 @@
+{
+  "endpoints": [
+    {
+      "path": "/v1/devices/{device_id}/status",
+      "method": "GET",
+      "success_status": 200,
+      "response_schema": {
+        "device_id": "string",
+        "status": "string",
+        "last_seen": "string"
+      }
+    },
+    {
+      "path": "/v1/diagnostics/summary",
+      "method": "GET",
+      "success_status": 200,
+      "response_schema": {
+        "total_events": "integer",
+        "severity_counts": "object"
+      }
+    },
+    {
+      "path": "/v1/maintenance/requests",
+      "method": "POST",
+      "success_status": 201,
+      "request_schema": {
+        "device_id": "string",
+        "reason": "string"
+      },
+      "response_schema": {
+        "request_id": "string",
+        "state": "string"
+      }
+    }
+  ]
+}

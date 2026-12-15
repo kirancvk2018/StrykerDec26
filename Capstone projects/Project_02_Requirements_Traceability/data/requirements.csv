@@ -1,0 +1,8 @@
+requirement_id,description,component_id,priority
+REQ-101,Validate diagnostic event schema,CMP-01,High
+REQ-102,Summarise severity counts,CMP-02,High
+REQ-103,Flag repeated timeout patterns,CMP-02,Medium
+REQ-104,Export review report,CMP-03,Medium
+REQ-105,Reject missing required fields,CMP-01,High
+REQ-106,Provide deterministic output,CMP-03,Low
+REQ-106,Duplicate ID deliberately seeded,CMP-03,Low

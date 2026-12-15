@@ -1,0 +1,6 @@
+test_id,requirement_id,test_name,status
+TST-01,REQ-101,Valid schema accepted,Pass
+TST-02,REQ-102,Severity summary counts,Pass
+TST-03,REQ-103,Repeated timeout flagged,Pass
+TST-04,REQ-999,Unknown requirement reference,Pass
+TST-04,REQ-104,Duplicate test ID seeded,Fail
